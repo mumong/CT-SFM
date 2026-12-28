@@ -1,5 +1,6 @@
 # CT-SFM: Cochlear Tonotopic Spectral Multiplexing
 
+[![DOI](https://zenodo.org/badge/github/1515460985.svg)](https://doi.org/10.5281/zenodo.25725643)
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF%20(12%20Pages)-b31b1b.svg)](paper.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Audit](https://img.shields.io/badge/Audit-Verified%20Official%20Splits-brightgreen.svg)](AUDIT6_FINAL_REPORT.md)
@@ -59,11 +60,13 @@ python plot_v2_figures.py
 ## Citation
 
 ```bibtex
-@article{wang2026ctsfm,
-  title   = {Cochlear Tonotopic Spectral Multiplexing: Exact-Rank Sub-Rank-1 Continual Adaptation of LLMs with Zero Forgetting and Conformal OOD Gating},
-  author  = {Mumon Wang},
-  year    = {2026},
-  url     = {https://github.com/mumong/CT-SFM}
+@misc{wang2026ctsfm,
+  title     = {Cochlear Tonotopic Spectral Multiplexing: Exact-Rank Sub-Rank-1 Continual Adaptation of LLMs with Zero Forgetting and Conformal OOD Gating},
+  author    = {Wang, Mumon},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25725644},
+  url       = {https://doi.org/10.5281/zenodo.25725644}
 }
 ```
 
