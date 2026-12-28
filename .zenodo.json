@@ -1,0 +1,24 @@
+{
+  "title": "Cochlear Tonotopic Spectral Multiplexing: Exact-Rank Sub-Rank-1 Continual Adaptation of LLMs with Zero Forgetting and Conformal OOD Gating",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Official paper, code, raw experimental logs, figures, and cold post-run audit ledger for CT-SFM (Cochlear Tonotopic Active Spectral Frequency Multiplexing) — an exact-rank, matrix-free rfft/irfft 2D-DCT continual PEFT framework for Large Language Models with zero forgetting (BWT=0.0), freeze-safe sympathetic harmonic resonance, and drift-free split-conformal OOD gating.",
+  "creators": [
+    {
+      "name": "Wang, Mumon",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "Continual Learning",
+    "Parameter-Efficient Fine-Tuning",
+    "PEFT",
+    "Large Language Models",
+    "Discrete Cosine Transform",
+    "Spectral Adaptation",
+    "Conformal Prediction",
+    "Zero Forgetting"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
